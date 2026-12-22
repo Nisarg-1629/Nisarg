@@ -1,13 +1,25 @@
-<h2><b>Project 5&6 one by one  read me file<br> i used chat gpt about 30% to 40% in  project 5,
-and may be more than 40% in project6 because I was absent in those lectures which contains the theory and logic of project6.</b></h2>
-<h3>Project 5 readme file</h3>
-<img width="1337" height="470" alt="Screenshot 2026-11-23 144430" src="https://github.com/user-attachments/assets/512def45-2afc-4da8-9724-2e21d5e7a556" />
-<img width="877" height="396" alt="Screenshot 2026-11-23 144507" src="https://github.com/user-attachments/assets/eec89680-ceb2-4f1b-8fd6-d29675dbffa3" />
-<img width="932" height="367" alt="Screenshot 2026-11-23 144551" src="https://github.com/user-attachments/assets/f0cce20d-3cd6-4bc6-b077-b87f921c972d" />
-<img width="488" height="418" alt="Screenshot 2026-11-23 144659" src="https://github.com/user-attachments/assets/06931baa-8d97-4359-bb11-0face7ca13f5" />
-<img width="471" height="751" alt="Screenshot 2026-11-23 144808" src="https://github.com/user-attachments/assets/91c6377c-e261-43d6-bcc8-dbd2eb49ecce" />
-<img width="416" height="745" alt="Screenshot 2026-11-23 144927" src="https://github.com/user-attachments/assets/d6751243-daa7-4fac-828d-6f2a80441845" />
-<h3>     </h3>
-<h3>project 6 readme file</h3>
-<img width="836" height="803" alt="Screenshot 2026-11-23 150249" src="https://github.com/user-attachments/assets/ef0298d2-ab4d-41ca-9ac2-67d6fab19d83" />
-<img width="587" height="657" alt="Screenshot 2026-11-23 150301" src="https://github.com/user-attachments/assets/3871d0b6-500b-4cbd-bab3-18f16d07d87e" />
+<h2>Practical exam 22-12-2026 3:00pm to 6:00pm</h2>
+
+<h4>choice 1 & 2</h4>
+
+<img width="767" height="837" alt="Screenshot 2026-12-22 165325" src="https://github.com/user-attachments/assets/582d0394-15f0-47d8-a38a-2958df7670a4" />
+
+<h4>choice 3</h4>
+
+<img width="912" height="751" alt="Screenshot 2026-12-22 165519" src="https://github.com/user-attachments/assets/2221f392-b01b-4d12-bae0-310a4f9b97a0" />
+
+<h4>choice 4</h4>
+
+<img width="962" height="572" alt="Screenshot 2026-12-22 165554" src="https://github.com/user-attachments/assets/b4e05caa-b7fb-423d-9238-a4af57270977" />
+
+<h4>choice 5 ( graph )</h4>
+
+<img width="875" height="718" alt="Screenshot 2026-12-22 165608" src="https://github.com/user-attachments/assets/27898277-50ac-43cc-b848-310856fd1f4a" />
+
+<img width="977" height="727" alt="Screenshot 2026-12-22 165621" src="https://github.com/user-attachments/assets/e33a0554-4f92-4a1b-aa7e-d4f0c8a657ad" />
+
+<img width="782" height="620" alt="Screenshot 2026-12-22 165631" src="https://github.com/user-attachments/assets/622889f2-64b0-4e8e-a01d-e10dd57b81b5" />
+
+<h4>choice 6</h4>
+
+<img width="345" height="175" alt="Screenshot 2026-12-22 165647" src="https://github.com/user-attachments/assets/aec138f2-fc30-4db2-a8bd-bb35c548ac53" />
