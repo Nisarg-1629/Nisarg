@@ -1,0 +1,2 @@
+<h2>Sir i used chatgpt about 40% or more because i was absent on that week , so i used ai that much , and i apologies for use that much ai , Sir whatever marks will you put it will be acceptable!!</h2>
+![alt text](<pr 7 8.png>) ![alt text](<pr 7 1.png>) ![alt text](<pr 7 2.png>) ![alt text](<pr 7 3.png>) ![alt text](<pr 7 4.png>) ![alt text](<pr 7 5.png>) ![alt text](<pr 7 6.png>) ![alt text](<pr 7 7.png>)
