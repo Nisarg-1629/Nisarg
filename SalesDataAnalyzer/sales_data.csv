@@ -1,0 +1,16 @@
+SalesID,Date,Product,Region,Sales,Profit,Year
+101,2022-01-15,Product A,North,500,120,2022
+102,2022-02-20,Product B,East,600,150,2022
+103,2022-03-10,Product C,West Coast,700,200,2022
+104,2022-04-05,Product D,South,800,240,2022
+105,2022-05-18,Product E,Central,550,110,2022
+106,2023-01-22,Product A,North,650,180,2023
+107,2023-02-14,Product B,East,720,,2023
+108,2023-03-30,Product C,West Coast,810,250,2023
+109,2023-04-12,Product D,South,900,310,2023
+110,2023-05-25,Product E,Central,620,140,2023
+111,2024-01-10,Product A,North,780,220,2024
+112,2024-02-19,Product B,East,,195,2024
+113,2024-03-08,Product C,West Coast,950,290,2024
+114,2024-04-21,Product D,South,1020,350,2024
+115,2024-05-11,Product E,Central,710,175,2024
