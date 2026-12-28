@@ -1,0 +1,1 @@
+<h2>Sir i used chatgpt about 30% or more because i was absent on that week , so i used ai that much , and i apologies for use that much ai , Sir whatever marks will you put it will be acceptable!!</h2>
